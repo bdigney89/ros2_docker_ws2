@@ -1,0 +1,8 @@
+source install/setup.bash
+sudo chmod 666 /dev/serial/by-id/usb-Basicmicro_Inc._USB_Roboclaw_2x15A-if00
+
+ros2 launch roboclaw_driver roboclaw_driver.launch.py
+ colcon build
+
+ros2 launch bno08x_driver bno085_i2c.launch.py
+

@@ -1,0 +1,3 @@
+alias sis="source ./install/setup.bash"
+alias cb="colcon build"
+
