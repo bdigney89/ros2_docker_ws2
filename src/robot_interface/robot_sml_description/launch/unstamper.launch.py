@@ -7,7 +7,7 @@ def generate_launch_description():
             package='twist_stamper',
             executable='twist_unstamper',
             remappings=[
-                ('cmd_vel_in', 'cmd_vel_stamped'),
+                ('cmd_vel_in', 'cmd_vel'),
                 ('cmd_vel_out', '/diffbot_base_controller/cmd_vel_unstamped'),
             ],
         ),
