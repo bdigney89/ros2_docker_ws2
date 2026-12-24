@@ -64,7 +64,7 @@ def generate_launch_description():
          {'product_name': 'LDLiDAR_LD19'},
          {'laser_scan_topic_name': 'scan'},
         {'point_cloud_2d_topic_name': 'pointcloud2d'},
-        {'frame_id': 'base_laser'},
+        {'frame_id': 'laser_frame'},
         {'port_name': '/dev/serial/by-id/usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Controller_0001-if00-port0'},
       #  {'port_name': '/dev/serial/by-id/usb-10c4_ea60_0001-if00-port0'},
         {'serial_baudrate': 230400},
