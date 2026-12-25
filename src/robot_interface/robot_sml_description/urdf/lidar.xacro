@@ -4,7 +4,7 @@
     <joint name="laser_joint" type="fixed">
         <parent link="chassis"/>
         <child link="laser_frame"/>
-        <origin xyz="0.330 0 0.430" rpy="${pi} ${pi} 0"/>
+        <origin xyz="0.330 0 0.430" rpy="0 0 0"/>
     </joint>
 
     <link name="laser_frame">
@@ -30,6 +30,14 @@
             <origin xyz="0 0 0" rpy="0 0 0"/>
         </xacro:inertial_cylinder>
     </link>
+
+    <joint name="laser_final_joint" type="fixed">
+        <parent link="laser_frame"/>
+        <child link="laser_frame_final"/>
+        <origin xyz="0 0 0" rpy="0 ${pi} 0"/>
+    </joint>
+
+    <link name="laser_frame_final"></link>
 
 
 </robot>
