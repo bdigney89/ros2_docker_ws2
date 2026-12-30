@@ -1,0 +1,22 @@
+source ./sourceThis.txt
+ros2 launch robot_interface motor_con_un_stamp.launch.py
+
+ros2 launch robot_interface  imu_lidar.launch.py
+
+rviz in /ros2_docker_ws2/src/robot_interface/robot_sml_description/rviz2/view_robot.rviz
+
+ros2 run teleop_twist_keyboard teleop_twist_keyboard --ros-args -p stamped:=true
+
+
+new robotclaw on jazzy 
+ros2 launch ros2_roboclaw_driver ros2_roboclaw_driver.launch.py
+
+new lidar on jazzy 
+https://github.com/Myzhar/ldrobot-lidar-ros2
+ros2 launch ldlidar_node ldlidar_bringup.launch.py
+ros2 lifecycle set /ldlidar_node configure
+ros2 lifecycle set /ldlidar_node activate
+
+or 
+ros2 launch ldlidar_node ldlidar_with_mgr.launch.py
+
